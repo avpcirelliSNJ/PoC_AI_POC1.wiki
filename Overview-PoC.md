@@ -39,7 +39,7 @@ Schematizing:
 - **qdrant/qdrant**: Lightweight vector database with an excellent web interface (port 6333).
 - **ollama/ollama**: For running models locally.
 
-# Implementation: AWS Resources (Cloud)
+# Evolution Cloud: AWS Resources 
 
 **AWS Resources (Low Cost)**
 - **IAM**: A user with an AmazonBedrockFullAccess policy.
