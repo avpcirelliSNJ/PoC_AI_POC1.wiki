@@ -16,6 +16,8 @@ In production, the local components are replaced by serverless, scalable AWS equ
 |Ollama / Llama3 |Amazon Bedrock (Claude 3.5 / Nova)|Enterprise-grade models via a secure API.| 
 
 
+<img width="687" height="431" alt="diagram" src="https://github.com/user-attachments/assets/bcfcb455-aaa5-4b25-bda7-7465048fedef" />
+
 ### 2\. Implementation Steps
 
 #### Step A: Setup the "Knowledge Base" (The Infrastructure)
@@ -57,4 +59,4 @@ Your C# code now simplifies into a single "Ask" method. You don't need to search
     
 *   **Citations:** The response includes Citations, telling the user exactly which PDF page the answer came from—essential for user trust.
     
-*   **Hybrid Search:** Bedrock automatically combines **Vector Search** (semantic) with **Keyword Search** (exact terms like "E405"), making it much more accurate than pure vector search.![alt](url)
+*   **Hybrid Search:** Bedrock automatically combines **Vector Search** (semantic) with **Keyword Search** (exact terms like "E405"), making it much more accurate than pure vector search.
